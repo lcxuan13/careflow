@@ -95,9 +95,11 @@ export default function PatientDetail({ p, state, user, userName, back, setModal
           ))}
         </div>
       </div>
-      <div className="card"><h3 style={{ marginTop: 0 }}>趨勢圖</h3>
+        <div className="card"><h3 style={{ marginTop: 0 }}>趨勢圖</h3>
         <div className="grid-2">
           <Trend history={p.vitalsHistory || []} label="收縮壓" pick={(v) => v.bp?.split('/')[0]} />
+          <Trend history={p.vitalsHistory || []} label="舒張壓" pick={(v) => v.bp?.split('/')[1]} />
+          <Trend history={p.vitalsHistory || []} label="心率" pick={(v) => v.hr} />
           <Trend history={p.vitalsHistory || []} label="血糖" pick={(v) => v.glucose} />
         </div>
       </div>
