@@ -4,6 +4,7 @@ import { isOpen, effStatus, orderText, lastGiven, safetyText } from '../domain/c
 import { fmtVitals, news2, VITAL_FIELDS } from '../domain/vitals.js';
 import { labName, evalLab, critical } from '../domain/labs.js';
 import { NewsBadge, Warnings } from '../ui/components.jsx';
+import Trend from './Trend.jsx'; 
 
 export default function PatientDetail({ p, state, user, userName, back, setModal, run }) {
   const edit = !p.archived && !p.voided;
@@ -94,7 +95,12 @@ export default function PatientDetail({ p, state, user, userName, back, setModal
           ))}
         </div>
       </div>
-
+      <div className="card"><h3 style={{ marginTop: 0 }}>趨勢圖</h3>
+        <div className="grid-2">
+          <Trend history={p.vitalsHistory || []} label="收縮壓" pick={(v) => v.bp?.split('/')[0]} />
+          <Trend history={p.vitalsHistory || []} label="血糖" pick={(v) => v.glucose} />
+        </div>
+      </div>
       <div className="card"><h3 style={{ marginTop: 0 }}>生命徵象歷史</h3>
         {!p.vitalsHistory?.length && <div className="muted">尚無紀錄</div>}
         {[...(p.vitalsHistory || [])].sort((a, b) => b.time.localeCompare(a.time)).map((v) => (
