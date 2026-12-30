@@ -1,0 +1,74 @@
+{
+ "classes": {
+  "青黴素類": [
+   "penicillin",
+   "盤尼西林",
+   "青黴素",
+   "amoxicillin",
+   "ampicillin",
+   "piperacillin",
+   "oxacillin",
+   "dicloxacillin",
+   "augmentin",
+   "curam",
+   "unasyn",
+   "tazocin",
+   "安莫西林"
+  ],
+  "頭孢子菌素類": [
+   "cephalosporin",
+   "頭孢",
+   "cefazolin",
+   "cephalexin",
+   "keflex",
+   "cefuroxime",
+   "ceftriaxone",
+   "rocephin",
+   "ceftazidime",
+   "cefepime",
+   "cefixime"
+  ],
+  "NSAID／Aspirin": [
+   "nsaid",
+   "aspirin",
+   "阿斯匹靈",
+   "bokey",
+   "ibuprofen",
+   "diclofenac",
+   "voren",
+   "voltaren",
+   "ketorolac",
+   "toradol",
+   "naproxen",
+   "mefenamic",
+   "ponstan",
+   "meloxicam",
+   "indomethacin",
+   "阿斯匹林"
+  ],
+  "磺胺類": [
+   "sulfa",
+   "磺胺",
+   "sulfamethoxazole",
+   "bactrim",
+   "baktar",
+   "sevatrim",
+   "sulfasalazine"
+  ],
+  "乙醯胺酚": [
+   "acetaminophen",
+   "paracetamol",
+   "普拿疼",
+   "panadol",
+   "scanol",
+   "ultracet",
+   "乙醯胺酚"
+  ]
+ },
+ "cross": [
+  [
+   "青黴素類",
+   "頭孢子菌素類"
+  ]
+ ]
+}
